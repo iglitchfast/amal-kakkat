@@ -1,5 +1,5 @@
-# Amal Kakkat portfolio
+# amal-kakkat
 
     npm install && npm run dev
 
-Edit `data/site.ts` for all content. Deploy: push to GitHub, import in Vercel.
+All content: `data/site.ts`. Dashed boxes on the site mark empty fields to fill in.
