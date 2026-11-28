@@ -1,0 +1,7 @@
+/* Page basics: variables, body, focus, selection */
+:root{--bg:#05070a;--p:#b15382;--pd:#a14a6e;--pl:#edcee2;--li:#f6f6f8;--ink:#0b1020;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:dark}
+*,*::before,*::after{box-sizing:inherit}
+html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!important}
+body{margin:0;background:var(--bg);color:#e8eaf0;font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:hidden}
+button{font:inherit}::selection{background:#b1538255;color:var(--pl)}
+a:focus-visible,button:focus-visible,input:focus-visible,[role=button]:focus-visible{outline:3px solid var(--p);outline-offset:3px}

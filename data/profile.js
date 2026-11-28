@@ -1,0 +1,12 @@
+/* ===== PROFILE DATA: name, role, ID card, About book, tags, Connect section ===== */
+const P={
+ name:"Amal Kakkat",short:"Amal",role:"AI enthusiast · Builder",email:"amaldileep465@gmail.com",chips:"C · DB · AI",photo:"assets/photo.jpg",
+ aboutBook:`<h4>Field notes</h4><p>Hi, I’m <em>Amal</em>. Engineering student and professional asker of “but why does this work?”</p><p>I like opening things up to see how they tick, then building something on top. C, databases and AI are my favourite toys.</p><p>I once built an IDE that only runs your code if you <em>scream</em> at it. It’s called Zetsuboteki. Yes, really.</p>`,
+ pageNow:`<h4>Right now</h4><ul><li>Training models, then breaking them, then fixing them</li><li>Co-running VICTIS. First product: Fixigo</li><li>Coordinating learners at TinkerHub SBCE</li><li>Debugging something. Always debugging something.</li></ul><p style="margin-top:.7rem;font-style:italic;color:#a14a6e">“Vae Victis.”</p>`,
+ kept:"and I kept building.",
+ terms:["C pointers", "Linux", "SQL Joins", "PyTorch", "Git", "Gradient Descent", "MongoDB", "Flutter", "Transformer", "Bash", "NumPy", "Neural Network", "Keras", "TensorFlow", "B-Tree", "Figma", "Pandas", "Embeddings", "MySQL", "Segfault", "LLMs", "RAG", "Vector DB", "Fine-tuning", "CNN", "Backprop", "scikit-learn", "OpenCV", "MediaPipe", "FastAPI", "React", "TypeScript", "Docker", "REST APIs", "WebSockets", "Supabase", "PostgreSQL", "XGBoost", "Hugging Face", "Prompting", "Three.js", "Redis", "Data Structures", "Attention", "Tokenizers", "SHAP"],
+ pills:[["POINTER","#d946ef","6%","14%"],["QUERY","#22c55e","74%","24%"],["TENSOR","#38bdf8","3%","58%"],["NODE","#3b82f6","80%","46%"],["FLUTTER","#f97316","10%","84%"],["BASH","#8b5cf6","58%","74%"]],
+ projects:[], /* old grid, unused. Your projects live in data/projects.js */
+ acc:[["About","Engineering student with a strong interest in building real, practical systems, focused on strengthening fundamentals while consistently building."],["Focus areas","C programming, databases and AI."],["Ventures","Co-founder of VICTIS, whose first product is Fixigo."],["Tech stack","Python, C++, JavaScript, Bash · PyTorch, TensorFlow, Keras, scikit-learn, NumPy, Pandas, SciPy, Matplotlib · MySQL, MongoDB · Flutter, Figma, Canva"]],
+ links:[["LinkedIn / amal-kakkat","https://linkedin.com/in/amal-kakkat",""],["GitHub / iglitchfast","https://github.com/iglitchfast","s"],["amaldileep465@gmail.com","mailto:amaldileep465@gmail.com",""],["Instagram / @xerophyte__","https://instagram.com/xerophyte__","g"]]
+};

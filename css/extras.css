@@ -1,0 +1,20 @@
+/* Loaded FIRST. Small animation + tweak rules that originally sat in the <head>. Later files can override them. */
+:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}
+#t2 span{display:inline-block;opacity:0;transform:translateY(.7em) rotate(10deg) scale(.6);text-shadow:0 0 26px #b153829a;animation:nin .8s cubic-bezier(.34,1.7,.5,1) var(--dl) forwards,nw 3s ease-in-out calc(var(--dl) + 1s) infinite,nc 5s ease-in-out var(--dl) infinite}
+@keyframes nin{to{opacity:1;transform:none}}@keyframes nw{0%,100%{translate:0 0;rotate:0deg}50%{translate:0 -.07em;rotate:2deg}}@keyframes nc{0%,100%{color:#edcee2}50%{color:#ff7ab8}}
+@media(prefers-reduced-motion:reduce){#t2 span{opacity:1;transform:none}}
+.bk-eye{transform-box:fill-box;transform-origin:center;animation:blk 4.5s infinite}@keyframes blk{0%,92%,100%{transform:scaleY(1)}96%{transform:scaleY(.1)}}
+.bk-ant{transform-box:fill-box;transform-origin:50% 100%;animation:ant 2.4s ease-in-out infinite alternate}@keyframes ant{to{transform:rotate(14deg)}}
+.bk-bob{animation:bob 3s ease-in-out infinite alternate}@keyframes bob{to{translate:0 -8px}}
+#kb.kbp span{animation:kw 2.6s ease-in-out calc(var(--i)*110ms + 1.2s) infinite,kc 6s linear calc(var(--i)*-300ms) infinite}
+@keyframes kw{0%,100%{translate:0 0;rotate:0deg;scale:1}50%{translate:0 -.16em;rotate:5deg;scale:1.07}}
+@keyframes kc{0%,100%{color:#fff}25%{color:#f9a8d4}50%{color:#67e8f9}75%{color:#fde68a}}
+@keyframes dr{0%,100%{translate:0 0;rotate:0deg}25%{translate:3px -4px;rotate:.8deg}50%{translate:-3px 3px;rotate:-.8deg}75%{translate:4px 2px;rotate:.5deg}}
+.rp{position:relative;z-index:3}
+.gc.sel{box-shadow:0 40px 90px #0b102077,0 0 0 1px #ffffff40}
+.gc.bp{animation:bp .4s ease-out}@keyframes bp{0%{scale:.98}50%{scale:1.04}100%{scale:1}}
+.mh{text-align:center;margin-top:1.6rem;letter-spacing:.14em}.bu{display:inline-block;animation:bu 1.2s ease-in-out infinite}@keyframes bu{50%{transform:translate(4px,-6px)}}
+.cw2.shk{animation:shk .8s cubic-bezier(.36,.07,.19,.97)}@keyframes shk{0%,100%{translate:0 0}15%{translate:-14px 0}30%{translate:12px 0}45%{translate:-9px 0}60%{translate:6px 0}75%{translate:-3px 0}}
+.sl::before{content:"";position:absolute;inset:0;background:linear-gradient(#ffffff0d 1px,transparent 1px) 0 0/24px 24px,linear-gradient(90deg,#ffffff0d 1px,transparent 1px) 0 0/24px 24px}.sl .pn0{position:relative;font:800 clamp(3rem,7vw,6rem) "JetBrains Mono";letter-spacing:0;color:#ffffff26;border:0;padding:0}
+.mq{padding:1.8rem 0;margin-top:3.2rem}
+.rg{left:63%}

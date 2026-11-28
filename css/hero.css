@@ -1,0 +1,27 @@
+/* Terminal background, intro text, ID card on a rope */
+/* hero */
+#term{position:fixed;inset:0;width:100%;height:100%;z-index:0;opacity:0;image-rendering:pixelated;pointer-events:none;transition:opacity 2s ease}
+body.ld #term{opacity:.9}
+.vig{position:fixed;inset:0;z-index:1;pointer-events:none;background:radial-gradient(ellipse at center,transparent 75%,var(--bg) 100%);opacity:.12}
+#hero{position:relative;z-index:2;min-height:100svh;overflow:hidden;--cw:200px}
+.hc{padding:20vh clamp(1.5rem,5vw,4rem) 0;will-change:transform,opacity}
+#hero h1{margin:0 0 1rem;font:800 clamp(3rem,9vw,6.5rem)/1.05 Inter;letter-spacing:-.05em;min-height:1.1em}
+#t1{color:var(--pd)}#t2{color:var(--pl)}#t2.car::after{content:"_";margin-left:.05em;animation:bl 1s steps(1) infinite}
+@keyframes bl{50%{opacity:0}}
+.cw{padding-top:1.2rem;opacity:0;transform:translateY(16px);transition:opacity .9s,transform .9s cubic-bezier(.22,1,.36,1)}.cw.on{opacity:1;transform:none}
+.click{cursor:pointer;border:0;border-radius:10px;padding:.65rem 1.5rem;font:800 1.25rem "JetBrains Mono";color:var(--pl);background:linear-gradient(#a14a6e,#7b2c4e);box-shadow:0 0 0 1px #edcee24d inset,0 10px 30px #0008;transition:transform .25s cubic-bezier(.22,1,.36,1),background .2s}
+.click:hover{background:linear-gradient(#b15382,#8c355f)}.click:active{transform:scale(.95)!important}
+.glitch{animation:gl .6s cubic-bezier(.25,.46,.45,.94) forwards}
+@keyframes gl{0%{opacity:1}20%{transform:translate(-3px,2px) skew(4deg);filter:drop-shadow(2px -2px 0 #ef4444)}40%{transform:translate(3px,-2px) skew(-4deg);filter:drop-shadow(-2px 2px 0 #3b82f6)}60%{opacity:.5;transform:translate(-4px,-1px) skew(8deg);filter:drop-shadow(3px 1px 0 #a855f7)}80%{opacity:.2;transform:translate(4px,3px) skew(-8deg)}100%{opacity:0;transform:scale(.8)}}
+#rope{position:absolute;inset:0;width:100%;height:100%;z-index:4;pointer-events:none}
+.idc{position:absolute;left:0;top:0;z-index:5;width:var(--cw);height:calc(var(--cw)*1.5);padding:12px;border-radius:22px;background:linear-gradient(165deg,#1d1d22,#0d0d10);box-shadow:0 30px 60px #000b,0 0 0 1px #ffffff14 inset;transform-origin:50% 0;visibility:hidden;touch-action:none;cursor:grab;user-select:none;will-change:transform}
+.idc:active{cursor:grabbing}
+.clip{position:absolute;top:-9px;left:50%;width:36px;height:16px;margin-left:-18px;border-radius:6px;background:#0a0a0c;border:2px solid #cbd5e1}
+.ph{position:relative;display:block;height:62%;border-radius:16px;overflow:hidden;background:linear-gradient(#eceef1,#9aa1ac)}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:none}.ph svg{position:absolute;inset:0;width:100%;height:100%}
+.ph .ad{position:absolute;inset:auto 0 8px;text-align:center;font:600 .62rem Poppins;color:#374151;opacity:0;transition:opacity .25s}.ph:hover .ad{opacity:1}
+.nm{font:600 1.22rem/1.1 Poppins,Inter;color:#fff;margin:.7rem .2rem 0}.rl{font:500 .62rem Poppins;color:#e5e7eb;margin:.2rem .25rem 0;letter-spacing:.03em}
+.bot{position:absolute;left:14px;right:14px;bottom:13px;display:flex;align-items:flex-end;justify-content:space-between;color:#fff}.bot svg{height:26px;width:48%;fill:#fff}.bot span{font:600 .55rem Poppins}
+#hint{display:none;position:absolute;bottom:1.5rem;inset-inline:0;text-align:center;font:600 .95rem "JetBrains Mono";letter-spacing:.2em;text-transform:uppercase;color:#edcee2cc;animation:pl 2s ease-in-out infinite;z-index:3}
+@keyframes pl{50%{opacity:.3}}
+@media(max-width:700px){#hero{--cw:150px}.idc{padding:9px}.nm{font-size:.95rem}}

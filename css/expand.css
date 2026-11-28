@@ -1,0 +1,5 @@
+/* "Hi!" card that expands to fill the screen */
+/* expand */
+#expand{height:300vh;position:relative;z-index:2}.stick{position:sticky;top:0;height:100vh;display:grid;place-items:center}
+#xc{width:50vw;height:60vh;border-radius:24px;background:#06080c;display:grid;place-items:center;will-change:width,height}
+#hi{font:900 clamp(4.5rem,13vw,9.5rem) "JetBrains Mono";color:var(--pl);letter-spacing:.1em;will-change:transform}

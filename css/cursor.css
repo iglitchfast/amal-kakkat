@@ -1,0 +1,7 @@
+/* Custom cursor ring + trail */
+#ring{--s:10px;--rc:#ff1744;position:fixed;left:0;top:0;width:0;height:0;z-index:99;pointer-events:none;opacity:0;transition:opacity .3s}
+#ring::before{content:"";position:absolute;left:calc(var(--s)/-2);top:calc(var(--s)/-2);width:var(--s);height:var(--s);border-radius:50%;background:var(--rc);box-shadow:0 0 10px 2px var(--rc),0 0 30px 8px color-mix(in srgb,var(--rc) 55%,transparent);transition:width .5s cubic-bezier(.22,1,.36,1),height .5s cubic-bezier(.22,1,.36,1),background .5s,box-shadow .5s}
+#ring.h{--s:18px}#ring.fill{--s:12px}
+#ring #rl{position:absolute;left:16px;top:12px;padding:.2rem .6rem;border-radius:99px;background:var(--rc);color:#fff;font:800 .6rem "JetBrains Mono";letter-spacing:.16em;white-space:nowrap;opacity:0;transform:translate(-12px,-8px) scale(.4);transform-origin:left top;box-shadow:0 0 14px 2px var(--rc),0 0 36px 6px color-mix(in srgb,var(--rc) 50%,transparent);transition:opacity .35s,transform .6s cubic-bezier(.34,1.56,.64,1),background .5s,box-shadow .5s}
+#ring.lb #rl{opacity:1;transform:none}
+.tr{position:fixed;left:0;top:0;border-radius:50%;pointer-events:none;z-index:98;background:var(--cc,#ff1744);opacity:0;will-change:transform}
